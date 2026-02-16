@@ -1,4 +1,3 @@
-from server import mcp
 import datetime
 import psutil
 from typing import Any, Dict, List
